@@ -1,16 +1,26 @@
-# chromatic-drift
+# Chromatic Drift
 
-Optical prism and mirror puzzle: bend and mix RGB light beams on a dark lab bench to illuminate target receptors in minimal moves.
+An original RGB optical bench puzzle: rotate brass mirrors, dichroic prisms, beam splitters, and combiner lenses to mix red, green, and blue light beams into exact target receptors.
+
+## How to play
+
+- **Tap / click** any brass optical tile (or move with **Arrow keys** and press **Space / Enter**) to rotate it 90°.
+- Mix additive primaries to light every target receptor:
+  - **Red + Green = Yellow**
+  - **Green + Blue = Cyan**
+  - **Red + Blue = Magenta**
+  - **Red + Green + Blue = White**
+- **Daily** mode serves a deterministic bench each day; **Practice** mode cycles through 8 handcrafted optical benches.
+- Toggle WebAudio feedback with **SFX On / Muted**, undo steps, reset the bench, and share your solve summary.
 
 ## Live demo
 
-After publishing, the site is served from GitHub Pages (GitHub Actions source).
+https://rabsum.github.io/chromatic-drift/
 
-## Development
+## Technical notes
 
-```bash
-test -f index.html && grep -qi '<title>' index.html && grep -qi 'viewport' index.html && grep -qi 'width=device-width' index.html && for f in *.js; do node --check "$f" || exit 1; done
-```
+- 100% client-side HTML/CSS/Canvas/WebAudio — zero external libraries or assets.
+- Honors `prefers-reduced-motion` and passes Blood Browser responsive checks across 320px–1280px.
 
 ## License
 
